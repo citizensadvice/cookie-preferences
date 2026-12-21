@@ -10,10 +10,10 @@
   },
   "dependencies": {
     "@citizensadvice/design-system": "8.0.3",
-    "sass": "^1.108.2"
+    "sass": "^1.109.0"
   },
   "devDependencies": {
     "esbuild": "^0.28.2",
-    "prettier": "3.10.1"
+    "prettier": "3.10.3"
   }
 }
